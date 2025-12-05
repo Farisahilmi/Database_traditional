@@ -1,0 +1,1 @@
+ini untuk database tradisional
